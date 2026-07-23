@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>个人信息收集清单 - 行测控时教练</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --ink: #102033;
+      --muted: #63758a;
+      --line: #dfe8f1;
+      --page: #f5f8fc;
+      --surface: #ffffff;
+      --navy: #173456;
+      --blue-soft: #eaf4ff;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--page);
+      color: var(--ink);
+      font-family: "Microsoft YaHei", "PingFang SC", "Noto Sans CJK SC", system-ui, sans-serif;
+      line-height: 1.72;
+    }
+    header {
+      background: var(--surface);
+      border-bottom: 1px solid var(--line);
+      padding: 28px 20px;
+    }
+    .wrap { max-width: 980px; margin: 0 auto; }
+    .brand { font-weight: 900; font-size: 26px; letter-spacing: 0; }
+    .sub { color: var(--muted); margin-top: 6px; font-weight: 600; }
+    nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 18px;
+    }
+    nav a {
+      color: var(--navy);
+      background: var(--blue-soft);
+      border: 1px solid #d8e9fa;
+      border-radius: 999px;
+      padding: 8px 14px;
+      text-decoration: none;
+      font-weight: 800;
+      font-size: 14px;
+    }
+    main {
+      max-width: 980px;
+      margin: 24px auto 48px;
+      padding: 0 20px;
+    }
+    article {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: 18px;
+      padding: 28px;
+      box-shadow: 0 16px 36px rgba(17, 33, 54, .07);
+    }
+    h1 { margin: 0 0 18px; font-size: 32px; line-height: 1.25; }
+    h2 { margin: 30px 0 12px; font-size: 22px; }
+    h3 { margin: 22px 0 8px; font-size: 18px; }
+    p, ul { margin: 10px 0; }
+    li { margin: 6px 0; }
+    code {
+      background: #f0f4f8;
+      border: 1px solid #dde8f1;
+      border-radius: 6px;
+      padding: 1px 5px;
+      font-family: Consolas, monospace;
+    }
+    blockquote {
+      margin: 16px 0;
+      padding: 12px 16px;
+      border-left: 4px solid var(--navy);
+      background: #f7fafc;
+      color: var(--muted);
+    }
+    .doc-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 18px 0;
+      overflow: hidden;
+      border-radius: 12px;
+      font-size: 14px;
+    }
+    .doc-table th, .doc-table td {
+      border: 1px solid var(--line);
+      padding: 10px;
+      vertical-align: top;
+      text-align: left;
+    }
+    .doc-table th { background: #f0f6fd; }
+    footer {
+      color: var(--muted);
+      font-size: 13px;
+      text-align: center;
+      padding: 24px 20px 38px;
+    }
+    @media (max-width: 640px) {
+      article { padding: 20px; border-radius: 14px; }
+      h1 { font-size: 26px; }
+      .brand { font-size: 22px; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <div class="brand">行测控时教练</div>
+      <div class="sub">合规文档中心。客服邮箱：2239938958@qq.com。发布前请补齐正式运营主体和生效日期。</div>
+      <nav>
+        <a href="./index.html">合规文档中心</a>
+        <a href="./privacy.html">隐私政策</a>
+        <a href="./agreement.html">用户协议</a>
+        <a href="./personal-info.html">个人信息收集清单</a>
+        <a href="./sdk-list.html">第三方 SDK 清单</a>
+        <a href="./child-privacy.html">儿童隐私说明</a>
+        <a href="./account-data.html">账号注销与数据删除</a>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <article><h1>个人信息收集清单草案</h1>
+<p>版本：2026-07-20</p>
+<blockquote>发布前请补齐运营主体、联系方式、保存期限和正式 URL。</blockquote>
+<table class="doc-table"><tbody>
+<tr><th>信息类型</th><th>具体字段</th><th>使用目的</th><th>收集时机</th><th>是否必须</th></tr>
+<tr><td>账号信息</td><td>手机号、内部邮箱映射、Supabase 用户 ID</td><td>注册登录、账号识别、云同步</td><td>用户注册或登录时</td><td>登录用户必须</td></tr>
+<tr><td>个人资料</td><td>昵称、头像 URL 或本地头像</td><td>展示账号资料、多设备同步</td><td>用户主动编辑时</td><td>可选</td></tr>
+<tr><td>训练记录</td><td>训练日期、总时长、板块用时、模块顺序、切换次数、完成状态</td><td>生成复盘、趋势诊断和训练建议</td><td>用户完成或保存训练时</td><td>核心功能必须</td></tr>
+<tr><td>个人模板</td><td>模块顺序、每个模块分钟数、目标总时长</td><td>保存个人训练节奏</td><td>用户保存模板时</td><td>可选</td></tr>
+<tr><td>错题信息</td><td>板块、错因、标题、备注、重练状态</td><td>错题管理、复盘、专项重练</td><td>用户录入错题时</td><td>可选</td></tr>
+<tr><td>错题图片</td><td>本地图片、云端图片 URL、图片上传时间</td><td>查看错题原图、AI 举一反三</td><td>用户拍照或从相册选择时</td><td>可选</td></tr>
+<tr><td>AI 解析结果</td><td>题目识别文本、错因分析、生成练习题</td><td>生成针对性训练</td><td>用户点击 AI 举一反三时</td><td>可选</td></tr>
+<tr><td>会员信息</td><td>会员等级、到期时间、激活码兑换状态</td><td>判断 Plus / Pro 权益</td><td>用户兑换激活码或登录同步时</td><td>会员功能必须</td></tr>
+<tr><td>激活码记录</td><td>激活码哈希、兑换次数、兑换账号、设备 ID、兑换时间</td><td>防止滥用、恢复会员权益</td><td>用户兑换激活码时</td><td>会员功能必须</td></tr>
+<tr><td>广告统计</td><td>广告 ID、广告位、曝光/点击/关闭事件、会员状态、是否游客</td><td>控制广告频次、评估广告效果</td><td>普通用户看到或操作广告时</td><td>免费版运营需要</td></tr>
+<tr><td>本机状态</td><td>设备 ID、登录状态、体验次数、同步时间</td><td>本地使用、云同步和试用次数控制</td><td>使用 App 时</td><td>基础运行需要</td></tr>
+</tbody></table>
+<h2>特别说明</h2>
+<ul>
+<li>当前登录界面是手机号形式，但为了避免短信费用，底层暂时把手机号映射成内部邮箱账号走 Supabase Email Auth。后续若接入真实短信验证码，不应破坏已有账号数据。</li>
+<li>App 不会主动读取通讯录、短信、精确定位、通话记录。</li>
+<li>错题图片只在用户主动拍照、选择相册或上传时处理。</li>
+<li>Pro 用户和私人全功能测试包默认不展示广告；普通用户广告统计仅用于运营，不进入计时运行页。</li>
+</ul></article>
+  </main>
+  <footer>© 行测控时教练。客服渠道：微信公众号“青职研究社”。</footer>
+</body>
+</html>
